@@ -1,0 +1,17 @@
+{
+  "name": "srms-backend",
+  "version": "1.0.0",
+  "description": "FixTech SRMS backend API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js"
+  },
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "mysql2": "^3.27.0"
+  }
+}
